@@ -1,5 +1,8 @@
 # Credit Risk Assessment with Missing Data Handling
 
+Abhishek Kumar
+DA25C002
+
 ## Overview
 This project demonstrates how different missing data handling strategies impact the performance of a credit risk classification model. Using the **UCI Credit Card Default Clients Dataset**, missing values are artificially introduced to simulate a realistic scenario. Four datasets are then created using three imputation strategies and listwise deletion. Logistic Regression models are trained on each dataset, and their performance is compared.
 
